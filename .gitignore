@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project
+data/cache/
+data/derived/*
+!data/derived/nmdb_station_selection_2019Q4.csv
+!data/derived/nmdb_station_selection_2008Q4.csv
+!data/derived/*__sensitivity.csv
+!data/derived/*__coincidences*.csv
+runs/
+*.zip
+*.parquet
+
+# Local secrets / scratch
+.env
+*.local.yaml
+scratch/

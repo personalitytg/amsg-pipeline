@@ -1,0 +1,38 @@
+scale_minutes: 360
+baseline_minutes: 8640
+baseline_gap_minutes: 2160
+false_dismissal: 0.1
+n_weather_events: 319
+trigger_stations:
+- OULU
+- APTY
+- FSMT
+- INVK
+- TERA
+- PWNK
+- MXCO
+- LMKS
+- JUNG
+- KERG
+- NEWK
+- NAIN
+pattern_cut: -0.2255
+flatness_cut: 0.4808
+template:
+  OULU: 1.2462
+  APTY: 1.0132
+  FSMT: 0.674
+  INVK: 0.7686
+  PWNK: 0.9592
+  MXCO: 0.6624
+  LMKS: 0.8368
+  KERG: 1.1384
+  NEWK: 0.913
+  NAIN: 0.8997
+  THUL: 0.645
+  ATHN: 0.3766
+  JUNG: 0.8704
+  JUNG1: 0.6016
+  TERA: 0.8809
+note: 2008-2009 weather (previous minimum), responses on the sanity-masked frame,
+  trigger = 2008 twelve, response set 15 stations; see experiments/rigidity_calibration_2008.py

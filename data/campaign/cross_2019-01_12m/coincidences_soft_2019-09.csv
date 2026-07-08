@@ -1,0 +1,2 @@
+nm_event_id,nm_start,nm_end,nm_direction,nm_peak_stations,nm_stations_hit,mag_event_id,mag_start,mag_end,mag_direction,mag_peak_stations,mag_opposite_max_z,mag_opposite_padded_z,mag_raw_support_nt,gap_minutes,solar_quiet,flow_speed_max,sym_h_min,bz_gsm_min,proton_density_max,verdict
+c0010,2019-09-13T12:50:00+00:00,2019-09-13T12:55:00+00:00,up,4,APTY|FSMT|OULU|PWNK,c0028,2019-09-13T12:40:00+00:00,2019-09-13T12:45:00+00:00,up,4,4.57,4.57,3.38,5.0,False,499.5,-12.0,-3.0,6.9,solar_wind

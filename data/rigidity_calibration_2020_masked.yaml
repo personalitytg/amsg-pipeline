@@ -1,0 +1,42 @@
+scale_minutes: 360
+baseline_minutes: 8640
+baseline_gap_minutes: 2160
+false_dismissal: 0.1
+n_weather_events: 128
+trigger_stations:
+- OULU
+- APTY
+- FSMT
+- INVK
+- IRKT
+- TERA
+- PWNK
+- MXCO
+- LMKS
+- TXBY
+- YKTK
+- JUNG
+pattern_cut: -0.1062
+flatness_cut: 0.5966
+template:
+  OULU: 1.011
+  APTY: 1.0765
+  FSMT: 0.9515
+  INVK: 0.6767
+  IRKT: 0.7637
+  TERA: 0.882
+  PWNK: 0.6535
+  MXCO: 0.5763
+  LMKS: 0.583
+  TXBY: 0.8465
+  YKTK: 0.895
+  JUNG: 0.9367
+  KERG: 0.39
+  KIEL2: 0.6002
+  NEWK: 0.2532
+  JUNG1: 0.5043
+  ROME: 0.3711
+  ATHN: 0.2254
+note: 2020 weather, responses measured on sanity-masked frame (network_tolerance default)
+  - matches what run_rigidity_check does at scoring time; same event set as the canonical
+  raw calibration, see experiments/rigidity_recalibration_masked.py

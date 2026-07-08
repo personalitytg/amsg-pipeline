@@ -1,0 +1,19 @@
+seed: 42
+bins: 8
+freq: null
+window_sizes:
+  - 64
+  - 128
+  - 256
+step_size: 16
+top_p: 0.05
+shift_d: 3
+null_shifts_count: 50
+null_shift_min: 0
+merge_gap_minutes: 30
+min_pair_valid_fraction: 0.9
+min_pair_tokens: 128
+orphan_partner_k: 3
+compress_level: 9
+missing_token: 255
+min_valid_fraction: 0.5

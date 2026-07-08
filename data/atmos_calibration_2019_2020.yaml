@@ -1,0 +1,164 @@
+span: 2019-01-01..2020-12-31
+reference_full_barometric_pct_per_hpa: -0.54
+diurnal:
+  OULU:
+    amplitude_pct: 0.13
+    phase_lt_hours: 12.09
+    amplitude_2019: 0.1228
+    phase_2019: 11.86
+    amplitude_2020: 0.1377
+    phase_2020: 12.3
+  APTY:
+    amplitude_pct: 0.1153
+    phase_lt_hours: 12.55
+    amplitude_2019: 0.1113
+    phase_2019: 12.35
+    amplitude_2020: 0.1196
+    phase_2020: 12.73
+  FSMT:
+    amplitude_pct: 0.1834
+    phase_lt_hours: 13.55
+    amplitude_2019: 0.1984
+    phase_2019: 14.52
+    amplitude_2020: 0.1818
+    phase_2020: 12.48
+  INVK:
+    amplitude_pct: 0.0932
+    phase_lt_hours: 13.53
+    amplitude_2019: 0.0952
+    phase_2019: 13.27
+    amplitude_2020: 0.0917
+    phase_2020: 13.8
+  IRKT:
+    amplitude_pct: 0.0947
+    phase_lt_hours: 11.03
+    amplitude_2019: 0.0833
+    phase_2019: 10.69
+    amplitude_2020: 0.1064
+    phase_2020: 11.29
+  TERA:
+    amplitude_pct: 0.1162
+    phase_lt_hours: 13.06
+    amplitude_2019: 0.1356
+    phase_2019: 13.4
+    amplitude_2020: 0.0956
+    phase_2020: 12.49
+  PWNK:
+    amplitude_pct: 0.1548
+    phase_lt_hours: 11.2
+    amplitude_2019: 0.1255
+    phase_2019: 12.15
+    amplitude_2020: 0.1904
+    phase_2020: 10.59
+  MXCO:
+    amplitude_pct: 0.0486
+    phase_lt_hours: 4.02
+    amplitude_2019: 0.0592
+    phase_2019: 6.23
+    amplitude_2020: 0.0578
+    phase_2020: 1.71
+  LMKS:
+    amplitude_pct: 0.0703
+    phase_lt_hours: 11.91
+    amplitude_2019: 0.0718
+    phase_2019: 12.1
+    amplitude_2020: 0.069
+    phase_2020: 11.7
+  TXBY:
+    amplitude_pct: 0.5751
+    phase_lt_hours: 11.83
+    amplitude_2019: 1.0503
+    phase_2019: 11.77
+    amplitude_2020: 0.1039
+    phase_2020: 12.43
+  YKTK:
+    amplitude_pct: 0.0719
+    phase_lt_hours: 12.3
+    amplitude_2019: 0.0236
+    phase_2019: 3.96
+    amplitude_2020: 0.158
+    phase_2020: 12.77
+  JUNG:
+    amplitude_pct: 0.194
+    phase_lt_hours: 11.06
+    amplitude_2019: 0.1437
+    phase_2019: 10.61
+    amplitude_2020: 0.2457
+    phase_2020: 11.32
+pressure:
+  OULU:
+    coef_pct_per_hpa: -0.0092
+    ci68:
+    - -0.0106
+    - -0.0071
+    n_6h_points: 2924
+  APTY:
+    coef_pct_per_hpa: -0.0278
+    ci68:
+    - -0.0291
+    - -0.0265
+    n_6h_points: 2924
+  FSMT:
+    coef_pct_per_hpa: -0.0099
+    ci68:
+    - -0.0187
+    - 0.0002
+    n_6h_points: 2910
+  INVK:
+    coef_pct_per_hpa: -0.0037
+    ci68:
+    - -0.0051
+    - -0.0021
+    n_6h_points: 2924
+  IRKT:
+    coef_pct_per_hpa: -0.0242
+    ci68:
+    - -0.026
+    - -0.0225
+    n_6h_points: 2908
+  TERA:
+    coef_pct_per_hpa: -0.0105
+    ci68:
+    - -0.0131
+    - -0.0078
+    n_6h_points: 2818
+  PWNK:
+    coef_pct_per_hpa: -0.0092
+    ci68:
+    - -0.0119
+    - -0.0062
+    n_6h_points: 2922
+  MXCO:
+    coef_pct_per_hpa: 0.0018
+    ci68:
+    - -0.0109
+    - 0.0153
+    n_6h_points: 2924
+  LMKS:
+    coef_pct_per_hpa: -0.0132
+    ci68:
+    - -0.0202
+    - -0.007
+    n_6h_points: 2924
+  TXBY:
+    coef_pct_per_hpa: 0.015
+    ci68:
+    - 0.005
+    - 0.0242
+    n_6h_points: 2890
+  YKTK:
+    coef_pct_per_hpa: -0.0168
+    ci68:
+    - -0.0192
+    - -0.0143
+    n_6h_points: 2917
+  JUNG:
+    coef_pct_per_hpa: 0.0127
+    ci68:
+    - 0.0022
+    - 0.0246
+    n_6h_points: 2922
+note: Measured by experiments/atmos_calibration_2019_2020.py; diurnal = first 24h
+  harmonic of minute deviations from a centered 24h median, stacked in local solar
+  time; pressure = 6-hourly regression of count deviations on ERA5 surface pressure
+  anomalies (both detrended by a centered 6-day median).

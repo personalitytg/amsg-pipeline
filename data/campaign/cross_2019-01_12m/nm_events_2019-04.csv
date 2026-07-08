@@ -1,0 +1,2 @@
+event_id,event_start,event_end,duration_minutes,direction,peak_stations,stations_hit
+c0001,2019-04-20T02:00:00+00:00,2019-04-20T02:05:00+00:00,5,up,4,APTY|FSMT|JUNG|TXBY

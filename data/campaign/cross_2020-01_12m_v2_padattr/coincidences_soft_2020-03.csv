@@ -1,0 +1,2 @@
+nm_event_id,nm_start,nm_end,nm_direction,nm_peak_stations,nm_stations_hit,mag_event_id,mag_start,mag_end,mag_direction,mag_peak_stations,mag_opposite_max_z,mag_opposite_padded_z,mag_raw_support_nt,gap_minutes,solar_quiet,flow_speed_max,sym_h_min,bz_gsm_min,proton_density_max,verdict
+c0007,2020-03-24T06:20:00+00:00,2020-03-24T06:25:00+00:00,down,4,APTY|INVK|LMKS|MXCO,c0077,2020-03-24T06:10:00+00:00,2020-03-24T06:20:00+00:00,up,4,4.29,5.09,5.79,0.0,False,475.6,-13.0,-2.3,4.4,solar_wind

@@ -1,0 +1,41 @@
+scale_minutes: 360
+baseline_minutes: 8640
+baseline_gap_minutes: 2160
+false_dismissal: 0.1
+n_weather_events: 123
+trigger_stations:
+- OULU
+- APTY
+- FSMT
+- INVK
+- IRKT
+- TERA
+- PWNK
+- MXCO
+- LMKS
+- TXBY
+- YKTK
+- JUNG
+pattern_cut: -0.2534
+flatness_cut: 1.1171
+template:
+  OULU: 0.868
+  APTY: 1.2092
+  FSMT: 1.245
+  INVK: 0.6603
+  IRKT: 0.5626
+  TERA: 0.8534
+  PWNK: 0.5342
+  MXCO: 0.408
+  LMKS: 0.6551
+  TXBY: 0.756
+  YKTK: 0.8372
+  JUNG: 0.7623
+  KERG: 0.4242
+  KIEL2: 0.4595
+  NEWK: 0.33
+  JUNG1: 0.5556
+  ROME: 0.3359
+  ATHN: 0.34
+note: 2020 weather (128 events, trigger on canonical 12, response on 18 stations,
+  peak 360-min sub-window); created 2026-07-04, see experiments/README.md part 2

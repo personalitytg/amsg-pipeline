@@ -1,0 +1,2 @@
+event_id,event_start,event_end,duration_minutes,direction,peak_stations,stations_hit
+c0001,2019-09-05T07:50:00+00:00,2019-09-05T07:55:00+00:00,5,down,4,APTY|FSMT|INVK|YKTK

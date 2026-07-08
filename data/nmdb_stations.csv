@@ -1,0 +1,35 @@
+# NMDB neutron monitor station metadata.
+# Values (coordinates, altitude, vertical cutoff rigidity) are approximate,
+# compiled from NMDB station tables and literature. Verify against
+# https://www.nmdb.eu/nest/help.php#stations before using in a publication.
+# cutoff_rigidity_gv: effective vertical geomagnetic cutoff, GV. Lower cutoff =
+# station sees lower-energy primaries (polar stations ~0, equatorial ~8-15).
+station,name,country,latitude_deg,longitude_deg,altitude_m,cutoff_rigidity_gv
+OULU,Oulu,Finland,65.05,25.47,15,0.81
+APTY,Apatity,Russia,67.57,33.40,181,0.65
+JUNG,Jungfraujoch IGY,Switzerland,46.55,7.98,3570,4.49
+JUNG1,Jungfraujoch NM64,Switzerland,46.55,7.98,3475,4.49
+KIEL2,Kiel,Germany,54.34,10.12,54,2.36
+NEWK,Newark,USA,39.68,-75.75,50,2.40
+MXCO,Mexico City,Mexico,19.33,-99.18,2274,8.28
+ATHN,Athens,Greece,37.97,23.78,260,8.53
+THUL,Thule,Greenland,76.50,-68.70,26,0.30
+SOPO,South Pole,Antarctica,-90.00,0.00,2820,0.10
+TERA,Terre Adelie,Antarctica,-66.65,140.00,32,0.01
+DOMC,Dome C,Antarctica,-75.06,123.20,3233,0.01
+INVK,Inuvik,Canada,68.36,-133.72,21,0.30
+NAIN,Nain,Canada,56.55,-61.68,46,0.30
+PWNK,Peawanuck,Canada,54.98,-85.44,53,0.30
+FSMT,Fort Smith,Canada,60.02,-111.93,180,0.30
+CALG,Calgary,Canada,51.08,-114.13,1128,1.08
+MOSC,Moscow,Russia,55.47,37.32,200,2.43
+NRLK,Norilsk,Russia,69.26,88.05,0,0.63
+IRKT,Irkutsk,Russia,52.47,104.03,435,3.64
+YKTK,Yakutsk,Russia,62.01,129.43,105,1.65
+TXBY,Tixie Bay,Russia,71.36,128.54,0,0.48
+MGDN,Magadan,Russia,60.04,151.05,220,2.10
+KERG,Kerguelen,France (TAAF),-49.35,70.25,33,1.14
+HRMS,Hermanus,South Africa,-34.43,19.23,26,4.58
+PTFM,Potchefstroom,South Africa,-26.68,27.09,1351,6.98
+LMKS,Lomnicky Stit,Slovakia,49.20,20.22,2634,3.84
+ROME,Rome,Italy,41.86,12.47,60,6.27

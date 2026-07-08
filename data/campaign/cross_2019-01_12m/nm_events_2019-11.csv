@@ -1,0 +1,3 @@
+event_id,event_start,event_end,duration_minutes,direction,peak_stations,stations_hit
+c0001,2019-11-01T07:00:00+00:00,2019-11-01T07:05:00+00:00,5,up,4,APTY|FSMT|IRKT|JUNG
+c0002,2019-11-29T16:40:00+00:00,2019-11-29T16:45:00+00:00,5,down,4,INVK|JUNG|LMKS|YKTK

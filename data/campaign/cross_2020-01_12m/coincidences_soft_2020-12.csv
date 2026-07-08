@@ -1,0 +1,2 @@
+nm_event_id,nm_start,nm_end,nm_direction,nm_peak_stations,nm_stations_hit,mag_event_id,mag_start,mag_end,mag_direction,mag_peak_stations,mag_opposite_max_z,mag_raw_support_nt,gap_minutes,solar_quiet,flow_speed_max,sym_h_min,bz_gsm_min,proton_density_max,verdict
+c0005,2020-12-05T16:20:00+00:00,2020-12-05T16:25:00+00:00,up,4,FSMT|LMKS|OULU|YKTK,c0008,2020-12-05T16:20:00+00:00,2020-12-05T16:25:00+00:00,down,4,3.85,3.32,-5.0,False,405.0,-4.0,-5.5,8.3,solar_wind
